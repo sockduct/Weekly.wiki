@@ -67,6 +67,7 @@
 
 ### Problem Solving
 
+* [Brilliant](https://brilliant.org/) - Math and science courses and problems targeting the gifted
 * [CodinGame](https://www.codingame.com/) - "(Through gaming) Let programmers keep on improving their coding skills by solving the World's most challenging problems, learn new concepts, and get inspired by the best developers"
 * [Project Euler](https://projecteuler.net/) - Any, a series of challenging mathematical/computer programming problems that will require more than just mathematical insights to solve
 
